@@ -1,7 +1,7 @@
 {
   "name": "lean-ai-setup",
-  "version": "1.2.0",
-  "description": "Installs and auto-updates ponytail, codebase-memory-mcp and graphify, with lean always-on instructions.",
+  "version": "1.3.0",
+  "description": "Installs and auto-updates ponytail, codebase-memory-mcp and graphify, with focused checks, task recovery and on-demand usage planning.",
   "author": { "name": "HeidariMilad" },
   "repository": "https://github.com/HeidariMilad/lean-ai-setup"
 }

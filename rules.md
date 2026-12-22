@@ -8,3 +8,7 @@ Code tools — use only when they clearly save effort:
 - Never index or build a graph unless the task needs it.
 
 Tool routing never overrides ponytail's "does this need to exist at all?" rule.
+
+Finish work in priority order. Reuse findings, filter noisy logs and change approach after repeated failures. Verify each useful milestone with focused checks, then run required broader checks. Continue through the full request.
+For long work at risk of interruption, checkpoint verified progress in existing task notes or a dedicated local work/ note. Include goal, changed paths, checks, remaining work and next step. Mention the path, omit secrets and preserve unrelated edits. On resume, compare notes with the current diff first.
+Use lean-budget for usage questions only. Keep the chosen model and never start a second session to switch models.

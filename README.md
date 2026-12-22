@@ -8,6 +8,17 @@ One install that sets up a lean, token-saving coding-agent setup for **Claude Co
 
 It also writes short routing rules ([rules.md](rules.md)) so the agent uses these tools only when they save tokens. It removes the "ALWAYS use me" hooks and instruction blocks the tools add themselves, because those make every session cost more.
 
+## Finishing and resuming work
+
+Both hosts load the same workflow. The agent checks each milestone and keeps going through the requested scope. For longer tasks at risk of interruption it records progress in existing notes or a local file under `work/`. Keep scratch notes out of commits. To resume, point the agent to the note and ask it to check the current diff before continuing. A sudden cutoff can still interrupt a milestone.
+
+Ask “How much usage do I have left, and how should I budget it until reset?” to use the bundled `lean-budget` skill. Ordinary coding runs no quota checks. The workflow never switches models or enforces a spending cap.
+
+- **Codex** uses recent local quota snapshots. For a direct check from this repository, run `python3 skills/lean-budget/scripts/usage.py`. The script scans seven UTC dates of local Codex session files, prints only usage windows and timestamps, and sends nothing over the network. Check Settings → Usage for live values.
+- **Claude Code** uses Claude's own figures. Run `/usage` and provide percentages and reset times if needed. No Codex data is used for Claude budgets.
+
+Weekly planning suggests a 10 percentage point reserve. You can choose another reserve or specify your working days. If you previously installed the standalone finish-lean skill, retire it after verifying the plugin update.
+
 ## Install
 
 **Claude Code** (also sets up Codex if it's installed):
